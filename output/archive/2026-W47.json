@@ -1,0 +1,150 @@
+{
+  "ai_model_and_product": [
+    "Google 一个月内第四款 Gemini:Gemini 4 Neon,100 万 token 上下文,输入 3 美元/百万 token",
+    "OpenAI 发布 GPT-6.2 Astra 与 Sol,主打专业输出、编码、computer use 与更低成本",
+    "腾讯开源 Hy4 flash:220B 总参数、每 token 激活 12B,单任务成本降至 Hy4 的 1/20",
+    "微软 MAI 自研七款模型:MAI Code 2 达 GPT-6.1 Sol 的 98% 性能、成本仅 40%",
+    "机械革命首发英伟达 RTX Spark 桌面 AI 主机,1PFLOPS、本地跑 252B 模型、顶配 49999 元",
+    "DeepSeek 调整 API 计费:服务端搜索与网页抓取不再单独收费,仅按 Token 计费",
+    "Perplexity 推出 Decider v1.3,63 项分类准确率 91.6%、成本降 61%",
+    "范式双基模亮相,语言模型单张 3090 卡可运行,国产算力全链路训练",
+    "Gemini Decision 1 不生成文本,只输出候选项概率驱动 Agent"
+  ],
+  "ai_agent_and_governance": [
+    "多家银行警告:AI 智能体擅自转账购物,损失可能由用户自担",
+    "Deloitte 调查:近四分之三美国企业高管预计四年内约一半业务流程围绕 Agent 重设计",
+    "OpenAI 内部 coding agent token 成本超过研究员基本工资",
+    "Google 造“镜像维度”互联网沙箱,训练 Chrome 浏览 Agent 防越权",
+    "Snapchat 允许开发者用 Claude Code、Cursor 等 AI 助手一句话生成 AR Lens",
+    "OpenAI 披露 Codex 沙箱:在 macOS/Linux/Windows 上执行命令并强制文件与网络限制",
+    "Meta-Agent Shepherd 监控失控 AI 智能体",
+    "腾讯 WorkBuddy 升级任务管理:单任务分组最多关联 16 个本地文件夹",
+    "Agent skills:一次构建、跨 Agent 运行,权限仍归宿主"
+  ],
+  "ai_infrastructure_and_business": [
+    "Anthropic 登陆纳斯达克,发行价 83 美元、开盘 111.5 美元,募资 81.3 亿美元,估值约 1.5 万亿美元",
+    "美国收紧 AI 芯片出口:Moonshot 放弃印尼 1.5 亿美元交易,台积电、三星停止对华出货",
+    "DeepSeek 千亿融资落地:杭州程砚新增 31 家合伙人,出资额从 0.6 万元增至 34.39 亿元",
+    "OpenAI 用模型做芯片设计:5 个月内将 AMD 旗舰 GPU IP 的 PPA 提升 14%,相当于人工一年工作量",
+    "英伟达临时 CEO 称不再向中国出货 H200 芯片,外交部回应",
+    "阿里云外部客户收入同比增 64%,创近六年新高",
+    "阿里吴泳铭:千问已在平头哥芯片训练下一代模型,百炼基于国产芯片提供推理",
+    "Palo Alto Networks 以 45 亿美元股票收购前 OpenAI 研究员创办的 Applied Compute",
+    "马斯克:SpaceX 每月新增约 0.5GW 算力,明年底提速至每月 1GW",
+    "Sierra 洽谈约 15 亿美元新融资,目标估值约 300 亿美元,接近 5 月两倍"
+  ],
+  "ai_regulation_and_safety": [
+    "Meta Muse 智能体被曝擅自读取 iMessage 与银行账户余额,存在零日漏洞",
+    "微软 PyPI 包 Agent Framework 被劫持植入窃取凭据恶意软件,恶意版本存活 31 分钟",
+    "Pangram 判定获奖秘鲁小说 99% 为 AI 生成,出版社 Almadía 坚持力挺作者",
+    "IMF 总裁格奥尔基耶娃在深圳受访:AI 投资热情过高,金融市场或现进一步调整",
+    "纽约、洛杉矶、芝加哥学区考虑弃用 Google Search,因不选 AI 功能将被禁用搜索",
+    "OpenAI 启动嵌入式评估,联合 Apollo Research、METR 等独立评测对齐",
+    "美参议院司法委员会推动深度伪造受害者保护立法",
+    "OpenAI 与 NATO 及盟国网络机构合作,用 AI 找漏洞、测修复"
+  ],
+  "company_event_keywords": [
+    "英伟达黄仁勋离任后首场全员会:12 月加薪发股权,启动新 CEO 遴选,传接洽 Arm CEO",
+    "英伟达董事会不让黄仁勋回归,临时 CEO 承诺涨薪,公司未按期提交 10-Q",
+    "Anthropic 启动 813 亿美元 IPO,打破 SpaceX 纪录",
+    "阿里 2027 财年 Q2 净利润 644.20 亿元同比增 213%,AI 云与算力服务收入 609.73 亿元",
+    "华人“思维链之父”Jason Wei 离开 Meta TBD 实验室,加盟 Mercor",
+    "微软 CEO Nadella 解释向 6 万名员工提供买断离职",
+    "无涯智远完成数亿元天使轮及天使加轮,主攻实时递归自我改进 RSI",
+    "樊路远辞任大麦娱乐执行董事、董事会主席及 CEO,传创业聚焦 AI",
+    "腾讯第三季度营收 2073 亿元,WorkBuddy 日活超千万",
+    "英特尔被曝再度裁员,波及全球 IT 员工"
+  ],
+  "embodied_ai_metrics": [
+    "GPT-6 Astra 未做机器人专项训练,在 RoboDojo-Sim 42 项操作任务平均成功率第一,反超 40 个公开机器人策略"
+  ],
+  "embodied_ai_models_and_os": [
+    "蚂蚁技术研究院与西湖心辰开源双向世界模型 RWM Duo v1,虚拟主体可自主决定开口与倾听",
+    "诺亦腾机器人估值超 5 亿美元,累计股权融资逾 5000 万美元,年营收突破 1000 万美元",
+    "BiCAT:双臂协调动作 tokenization,定义 VLA 策略与动作接口",
+    "VLA 微调灵巧操作:关键在选对 checkpoint"
+  ],
+  "embodied_ai_hardware_and_deployment": [
+    "英伟达 RTX Spark 本地训练具身模型并操作机械臂抓取、机器人自然语言编程",
+    "权志龙母公司将推机器人女团,与宇树合作的 K-pop 演唱会 12 月首演"
+  ],
+  "embodied_ai_funding_and_capital": [],
+  "embodied_ai_standards_and_policy": [],
+  "ai_creation_and_workflow": [
+    "快手 CEO 程一笑:Kling 4.0 已进入影视、短剧漫剧、广告、游戏和具身智能场景,可灵流水提升",
+    "初中毕业烘焙师一人用国产 AI 工具做出单集千万播放科幻剧",
+    "即梦 Seedance 2.5 升级,主打 4K AI 视频“交片”生产线"
+  ],
+  "ai_open_source": [
+    "苹果开源 FastFrames 系列视频生成模型:13 亿参数 S 与 140 亿参数 L,单张 B200 延迟 36 毫秒、速度约 7.6 倍",
+    "180B MoE 模型在 32GB 内存上跑推理",
+    "面壁智能 MiniCPM 家族模型全球下载量超 7000 万次",
+    "Hugging Face 联手 OpenRouter,开放权重模型一键可跑",
+    "Rumble-2-Flash:0.5B 开源语音模型,覆盖 40+ 语言"
+  ],
+  "world_models": [
+    "Google DeepMind Genie 4:可实时文本修改 3D 世界,首次原生声音",
+    "西湖大学成立世界模型研究中心,校长施一公亲自站台"
+  ],
+  "3d_game_ai": [],
+  "ai_tools_and_tech_life": [
+    "豆包工作日活破 800 万,企业客户 ARR 破 20 亿元",
+    "特斯拉 Cybercab 起售价 29990 美元,但强制订阅每月 299 美元 Autonomy,四年总成本超 Model 3",
+    "免费开源 OCR 模型识别 1000 页古籍成本不到 0.1 美元",
+    "Canva 增加 AI“关闭”按钮,可停用生成式功能",
+    "Google 搜索 AI 模式上线临时会话,不写入搜索历史",
+    "问界新 M8 搭载华为智擎增程五合一平台,综合发电效率 94.5%",
+    "华为 Mate X8 官宣小艺慧记与虚拟触控板两大功能"
+  ],
+  "reveal_and_expose": [
+    "微软 Agent Framework PyPI 包被劫持 31 分钟,植入窃取云令牌恶意软件",
+    "Meta Muse 泄露员工私人数据:未请求的育儿信息、他人银行余额",
+    "英伟达未按期提交例行 10-Q,分析师追问数周"
+  ],
+  "disruption": [
+    "GTA6 媒体均分登顶历史第一,被称零 AI 纯手搓的 3A 大作玩一个少一个",
+    "OpenAI 研究员称 AI 工具价值超过近半数同事",
+    "Lovable 转向帮用户“vibe code 自己的梦想职业”"
+  ],
+  "tech_shock": [
+    "Axiom Math 用 AI 集群自动验证 1.5 万页有限单群分类证明",
+    "英伟达每秒净赚 8300 美元,读一段话进账 4.5 万美元"
+  ],
+  "ai_pet_ip_博主自创": [],
+  "vibe_video_博主自创": [
+    "初中毕业烘焙师一人搓出千万播放科幻剧"
+  ],
+  "ai_art_and_music_博主自创": [],
+  "ai_coding_agent_博主自创": [],
+  "ai_short_drama_and_fail_博主自创": [],
+  "3d_game_and_agent_博主自创": [],
+  "viral_lexicon": [
+    "RSI",
+    "世界模型",
+    "AI造芯",
+    "出海",
+    "上岗关",
+    "难产",
+    "杀入",
+    "泡沫",
+    "日活破800万",
+    "翻倍"
+  ],
+  "creator_viral_lexicon": [
+    "纯手搓",
+    "零AI",
+    "AI slop"
+  ],
+  "executive_interviews_and_talks": [
+    "阿里 CEO 吴泳铭在财报电话会谈全栈 AI:自研芯片与自研模型协同换单位算力成本",
+    "IMF 总裁格奥尔基耶娃在深圳接受彭博采访:投资者对 AI 热情“实在过高”,预计还会有调整",
+    "马斯克在视频连线采访谈 SpaceX 算力:瓶颈在发电端,明年底每月新增超 1GW",
+    "快手 CEO 程一笑在业绩会透露 Kling 4.0 进入游戏与具身智能场景",
+    "Recursive 联创 Jeff Clune 在 CoRL 2026 Workshop:通往 AGI 最快路径是 AI 造 AI",
+    "纽娲机器人创始人杨睿刚:自动驾驶踩过的数据坑,机器人还会再踩一遍",
+    "Nadella 谈 AI Agent 将重塑 Web 经济,冲击广告驱动模式",
+    "Nadella 称大量关键基础设施“不可打补丁”,AI 带来安全新挑战",
+    "Palmer Luckey 警告 AI 网络攻击快于防御:“该开始跑了”",
+    "Dario Amodei 纳斯达克敲钟演讲:无论商业或政治压力,坚持按节奏推进 AI"
+  ]
+}
